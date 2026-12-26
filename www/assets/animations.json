@@ -1,0 +1,354 @@
+{
+  "bunny": {
+    "idle": [
+      "anim/bunny_idle"
+    ],
+    "sleep": [
+      "anim/bunny_sleep"
+    ],
+    "celebrate": [
+      "anim/bunny_celebrate"
+    ],
+    "swim": [
+      "anim/bunny_swim"
+    ],
+    "play": [
+      "anim/bunny_play"
+    ],
+    "love": [
+      "anim/bunny_love"
+    ],
+    "hatch": [
+      "anim/bunny_hatch0",
+      "anim/bunny_hatch1",
+      "anim/bunny_hatch2",
+      "anim/bunny_hatch3"
+    ],
+    "baby": [
+      "anim/bunny_baby0",
+      "anim/bunny_baby1",
+      "anim/bunny_baby2",
+      "anim/bunny_baby3"
+    ],
+    "grow": [
+      "anim/bunny_grow0",
+      "anim/bunny_grow1",
+      "anim/bunny_grow2",
+      "anim/bunny_grow3"
+    ],
+    "eat": [
+      "anim/bunny_eat0",
+      "anim/bunny_eat1",
+      "anim/bunny_eat2",
+      "anim/bunny_eat3"
+    ]
+  },
+  "hamster": {
+    "idle": [
+      "anim/hamster_idle"
+    ],
+    "sleep": [
+      "anim/hamster_sleep"
+    ],
+    "celebrate": [
+      "anim/hamster_celebrate"
+    ],
+    "swim": [
+      "anim/hamster_swim"
+    ],
+    "play": [
+      "anim/hamster_play"
+    ],
+    "love": [
+      "anim/hamster_love"
+    ],
+    "hatch": [
+      "anim/hamster_hatch0",
+      "anim/hamster_hatch1",
+      "anim/hamster_hatch2",
+      "anim/hamster_hatch3"
+    ],
+    "baby": [
+      "anim/hamster_baby0",
+      "anim/hamster_baby1",
+      "anim/hamster_baby2",
+      "anim/hamster_baby3"
+    ],
+    "grow": [
+      "anim/hamster_grow0",
+      "anim/hamster_grow1",
+      "anim/hamster_grow2",
+      "anim/hamster_grow3"
+    ],
+    "eat": [
+      "anim/hamster_eat0",
+      "anim/hamster_eat1",
+      "anim/hamster_eat2",
+      "anim/hamster_eat3"
+    ]
+  },
+  "shark": {
+    "idle": [
+      "anim/shark_idle"
+    ],
+    "sleep": [
+      "anim/shark_sleep"
+    ],
+    "celebrate": [
+      "anim/shark_celebrate"
+    ],
+    "swim": [
+      "anim/shark_swim"
+    ],
+    "play": [
+      "anim/shark_play"
+    ],
+    "love": [
+      "anim/shark_love"
+    ],
+    "hatch": [
+      "anim/shark_hatch0",
+      "anim/shark_hatch1",
+      "anim/shark_hatch2",
+      "anim/shark_hatch3"
+    ],
+    "baby": [
+      "anim/shark_baby0",
+      "anim/shark_baby1",
+      "anim/shark_baby2",
+      "anim/shark_baby3"
+    ],
+    "grow": [
+      "anim/shark_grow0",
+      "anim/shark_grow1",
+      "anim/shark_grow2",
+      "anim/shark_grow3"
+    ],
+    "eat": [
+      "anim/shark_eat0",
+      "anim/shark_eat1",
+      "anim/shark_eat2",
+      "anim/shark_eat3"
+    ]
+  },
+  "goldfish": {
+    "idle": [
+      "anim/goldfish_idle"
+    ],
+    "sleep": [
+      "anim/goldfish_sleep"
+    ],
+    "celebrate": [
+      "anim/goldfish_celebrate"
+    ],
+    "swim": [
+      "anim/goldfish_swim"
+    ],
+    "play": [
+      "anim/goldfish_play"
+    ],
+    "love": [
+      "anim/goldfish_love"
+    ],
+    "hatch": [
+      "anim/goldfish_hatch0",
+      "anim/goldfish_hatch1",
+      "anim/goldfish_hatch2",
+      "anim/goldfish_hatch3"
+    ],
+    "baby": [
+      "anim/goldfish_baby0",
+      "anim/goldfish_baby1",
+      "anim/goldfish_baby2",
+      "anim/goldfish_baby3"
+    ],
+    "grow": [
+      "anim/goldfish_grow0",
+      "anim/goldfish_grow1",
+      "anim/goldfish_grow2",
+      "anim/goldfish_grow3"
+    ],
+    "eat": [
+      "anim/goldfish_eat0",
+      "anim/goldfish_eat1",
+      "anim/goldfish_eat2",
+      "anim/goldfish_eat3"
+    ]
+  },
+  "kitty": {
+    "idle": [
+      "anim/kitty_idle"
+    ],
+    "sleep": [
+      "anim/kitty_sleep"
+    ],
+    "celebrate": [
+      "anim/kitty_celebrate"
+    ],
+    "swim": [
+      "anim/kitty_swim"
+    ],
+    "play": [
+      "anim/kitty_play"
+    ],
+    "love": [
+      "anim/kitty_love"
+    ],
+    "hatch": [
+      "anim/kitty_hatch0",
+      "anim/kitty_hatch1",
+      "anim/kitty_hatch2",
+      "anim/kitty_hatch3"
+    ],
+    "baby": [
+      "anim/kitty_baby0",
+      "anim/kitty_baby1",
+      "anim/kitty_baby2",
+      "anim/kitty_baby3"
+    ],
+    "grow": [
+      "anim/kitty_grow0",
+      "anim/kitty_grow1",
+      "anim/kitty_grow2",
+      "anim/kitty_grow3"
+    ],
+    "eat": [
+      "anim/kitty_eat0",
+      "anim/kitty_eat1",
+      "anim/kitty_eat2",
+      "anim/kitty_eat3"
+    ]
+  },
+  "dragon": {
+    "idle": [
+      "anim/dragon_idle"
+    ],
+    "sleep": [
+      "anim/dragon_sleep"
+    ],
+    "celebrate": [
+      "anim/dragon_celebrate"
+    ],
+    "swim": [
+      "anim/dragon_swim"
+    ],
+    "play": [
+      "anim/dragon_play"
+    ],
+    "love": [
+      "anim/dragon_love"
+    ],
+    "hatch": [
+      "anim/dragon_hatch0",
+      "anim/dragon_hatch1",
+      "anim/dragon_hatch2",
+      "anim/dragon_hatch3"
+    ],
+    "baby": [
+      "anim/dragon_baby0",
+      "anim/dragon_baby1",
+      "anim/dragon_baby2",
+      "anim/dragon_baby3"
+    ],
+    "grow": [
+      "anim/dragon_grow0",
+      "anim/dragon_grow1",
+      "anim/dragon_grow2",
+      "anim/dragon_grow3"
+    ],
+    "eat": [
+      "anim/dragon_eat0",
+      "anim/dragon_eat1",
+      "anim/dragon_eat2",
+      "anim/dragon_eat3"
+    ]
+  },
+  "pigfish": {
+    "idle": [
+      "anim/pigfish_idle"
+    ],
+    "sleep": [
+      "anim/pigfish_sleep"
+    ],
+    "celebrate": [
+      "anim/pigfish_celebrate"
+    ],
+    "swim": [
+      "anim/pigfish_swim"
+    ],
+    "play": [
+      "anim/pigfish_play"
+    ],
+    "love": [
+      "anim/pigfish_love"
+    ],
+    "hatch": [
+      "anim/pigfish_hatch0",
+      "anim/pigfish_hatch1",
+      "anim/pigfish_hatch2",
+      "anim/pigfish_hatch3"
+    ],
+    "baby": [
+      "anim/pigfish_baby0",
+      "anim/pigfish_baby1",
+      "anim/pigfish_baby2",
+      "anim/pigfish_baby3"
+    ],
+    "grow": [
+      "anim/pigfish_grow0",
+      "anim/pigfish_grow1",
+      "anim/pigfish_grow2",
+      "anim/pigfish_grow3"
+    ],
+    "eat": [
+      "anim/pigfish_eat0",
+      "anim/pigfish_eat1",
+      "anim/pigfish_eat2",
+      "anim/pigfish_eat3"
+    ]
+  },
+  "turtle": {
+    "idle": [
+      "anim/turtle_idle"
+    ],
+    "sleep": [
+      "anim/turtle_sleep"
+    ],
+    "celebrate": [
+      "anim/turtle_celebrate"
+    ],
+    "swim": [
+      "anim/turtle_swim"
+    ],
+    "play": [
+      "anim/turtle_play"
+    ],
+    "love": [
+      "anim/turtle_love"
+    ],
+    "hatch": [
+      "anim/turtle_hatch0",
+      "anim/turtle_hatch1",
+      "anim/turtle_hatch2",
+      "anim/turtle_hatch3"
+    ],
+    "baby": [
+      "anim/turtle_baby0",
+      "anim/turtle_baby1",
+      "anim/turtle_baby2",
+      "anim/turtle_baby3"
+    ],
+    "grow": [
+      "anim/turtle_grow0",
+      "anim/turtle_grow1",
+      "anim/turtle_grow2",
+      "anim/turtle_grow3"
+    ],
+    "eat": [
+      "anim/turtle_eat0",
+      "anim/turtle_eat1",
+      "anim/turtle_eat2",
+      "anim/turtle_eat3"
+    ]
+  }
+}

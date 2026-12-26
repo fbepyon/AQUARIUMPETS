@@ -1,0 +1,57 @@
+{
+  "foodtype": {
+    "frames": [
+      "foodtype0.png",
+      "foodtype1.png",
+      "foodtype2.png",
+      "foodtype3.png",
+      "foodtype4.png",
+      "foodtype5.png",
+      "foodtype6.png"
+    ]
+  },
+  "sink": {
+    "frames": [
+      "sink0.png",
+      "sink1.png",
+      "sink2.png",
+      "sink3.png",
+      "sink4.png",
+      "sink5.png",
+      "sink6.png",
+      "sink7.png"
+    ]
+  },
+  "crumble": {
+    "frames": [
+      "crumble0.png",
+      "crumble1.png",
+      "crumble2.png",
+      "crumble3.png",
+      "crumble4.png",
+      "crumble5.png"
+    ]
+  },
+  "eat": {
+    "frames": [
+      "eat0.png",
+      "eat1.png",
+      "eat2.png",
+      "eat3.png",
+      "eat4.png",
+      "eat5.png"
+    ]
+  },
+  "flake": {
+    "frames": [
+      "flake0.png",
+      "flake1.png",
+      "flake2.png",
+      "flake3.png",
+      "flake4.png",
+      "flake5.png",
+      "flake6.png",
+      "flake7.png"
+    ]
+  }
+}
